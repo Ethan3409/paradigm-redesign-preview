@@ -120,7 +120,7 @@ var FORM_EMAIL = "crystal@paradigmboxers.com";
   var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (calm || !("IntersectionObserver" in window)) return;
   document.documentElement.classList.add("js");
-  var sel = ".sec h1, .sec h2, .sec .lead, .head, .story-copy, .story-art .print, .panel, .ledger-list li, .trait-grid li, .voice blockquote, .dog-card, .pup-card, .info-card, .step, .card-outline, .health-card, .split > div, .spec, .pledge-list li, .gallery a, .poster-img, .cols-3 > div";
+  var sel = ".legacy-head, .legend, .tribute-grid > div, .sec h1, .sec h2, .sec .lead, .head, .story-copy, .story-art .print, .panel, .ledger-list li, .trait-grid li, .voice blockquote, .dog-card, .pup-card, .info-card, .step, .card-outline, .health-card, .split > div, .spec, .pledge-list li, .gallery a, .poster-img, .cols-3 > div";
   var els = Array.prototype.slice.call(document.querySelectorAll(sel));
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
