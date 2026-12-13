@@ -200,7 +200,9 @@ main > .sec.maroon:first-child h1.script::after, h1.script::after { content: "";
 .pup-card .status.pending { background: #f2ddd2; color: var(--rust); }
 
 .two-pups { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; max-width: 980px; margin: 36px auto 0; }
-.two-pups .pup-card img { aspect-ratio: 4 / 3; }
+.two-pups > div { display: flex; flex-direction: column; }
+.two-pups .pup-card { flex: 1; }
+.two-pups .pup-card img { aspect-ratio: auto; height: auto; }
 .gallery.collage { grid-template-columns: 1fr; margin-top: 14px; }
 .gallery.collage a { aspect-ratio: 1; }
 @media (max-width: 700px) { .two-pups { grid-template-columns: 1fr; } }
